@@ -1,0 +1,235 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Alisa ♡</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#180d19;color:#fff0f5;font-family:Poppins,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(ellipse at top,#593047 0%,#211222 50%,#100a14 100%)}
+nav{position:sticky;top:0;z-index:10;background:#160d19eF;backdrop-filter:blur(12px);padding:16px;text-align:center;border-bottom:1px solid #ffffff20}
+nav a{color:#f6c6d7;text-decoration:none;margin:0 12px;font-size:12px}
+section{padding:85px 20px;text-align:center;max-width:850px;margin:auto}
+h1,h2{font-family:"Playfair Display",serif;font-weight:400}
+h1{font-size:clamp(42px,9vw,78px);line-height:1.2;color:#ffe3eb}
+h2{font-size:35px;color:#f8c5d7;margin-bottom:20px}
+.script{font-family:"Great Vibes",cursive;color:#f4b8ce;font-size:clamp(38px,8vw,65px)}
+p{line-height:1.9;color:#e8d5df;font-size:14px}
+.hero{min-height:85vh;display:flex;flex-direction:column;justify-content:center;align-items:center;position:relative}
+.hero:before{content:"HAPPY BIRTHDAY";position:absolute;z-index:-1;font-size:clamp(40px,12vw,110px);font-weight:bold;color:#ffffff08;letter-spacing:8px;pointer-events:none}
+button{border:1px solid #eebbd0;background:#f4c1d3;color:#291321;padding:13px 24px;border-radius:30px;cursor:pointer;font:inherit;margin:12px 5px;transition:.3s}
+button:hover{transform:translateY(-3px);box-shadow:0 8px 25px #ed9cbd55}
+.card{background:#ffffff0b;border:1px solid #ffffff20;border-radius:22px;padding:28px;margin:20px auto;max-width:600px;backdrop-filter:blur(10px)}
+.letter{display:none;text-align:left;animation:open .8s ease}
+.letter.show{display:block}
+@keyframes open{from{opacity:0;transform:translateY(20px) scale(.97)}to{opacity:1;transform:none}}
+.envelope{font-size:85px;cursor:pointer;transition:.4s}
+.envelope:hover{transform:scale(1.12) rotate(-5deg)}
+.jar,.gift,.star{font-size:55px;cursor:pointer;display:inline-block;margin:12px;transition:.3s}
+.jar:hover,.gift:hover,.star:hover{transform:scale(1.2)}
+.message{min-height:55px;color:#ffd3e2;font-family:"Playfair Display",serif;font-size:20px;margin:20px auto}
+.gifts{display:flex;justify-content:center;flex-wrap:wrap}
+.cake{font-size:100px;cursor:pointer;display:inline-block}
+#candle{font-size:28px;display:block;animation:flicker .5s infinite alternate}
+@keyframes flicker{to{opacity:.4;transform:scale(.85)}}
+.petals{position:fixed;top:-30px;z-index:5;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(500deg);opacity:0}}
+footer{padding:50px 15px;text-align:center;color:#e6b6ca}
+#final{display:none;position:fixed;inset:0;background:#160b1cf5;z-index:30;align-items:center;justify-content:center;padding:25px;text-align:center}
+#final.show{display:flex;animation:open .7s}
+#final h2{font-size:clamp(35px,8vw,65px)}
+</style>
+</head>
+<body>
+
+<nav>
+<a href="#home">HOME</a>
+<a href="#letter">LETTER</a>
+<a href="#jar">HAPPINESS</a>
+<a href="#gifts">GIFTS</a>
+</nav>
+
+<section class="hero" id="home">
+<div class="script">A little surprise for</div>
+<h1>Happy Birthday<br>Alisa ♡</h1>
+<p>A beautiful soul deserves a beautiful day.</p>
+<a href="#letter"><button>OPEN YOUR SURPRISE ♥</button></a>
+<div class="script">Made with love ♡</div>
+</section>
+
+<section id="letter">
+<div class="script">Something from my heart</div>
+<h2>A Secret Letter 💌</h2>
+<p>Alisa, someone has a little message for you...</p>
+<div class="envelope" onclick="openLetter()">💌</div>
+<button onclick="openLetter()">OPEN YOUR LETTER</button>
+<div class="card letter" id="letterText">
+<h2>Dear Alisa, 💗</h2>
+<p>Some people enter our lives and make ordinary moments a little more special. I'm genuinely glad that you're one of those people.</p>
+<br>
+<p>On your birthday, I wish you endless happiness, beautiful memories, success in everything you dream of, and countless reasons to smile.</p>
+<br>
+<p>I hope you never doubt yourself, never stop chasing your dreams, and never lose that beautiful spark that makes you who you are.</p>
+<br>
+<p>Thank you for being such a wonderful friend. May we create many more funny memories, share countless conversations, and celebrate many more birthdays.</p>
+<br>
+<p>Stay happy, keep shining and always be yourself.</p>
+<br>
+<h2>Happy Birthday, Alisa! 🌷</h2>
+<p>With lots of best wishes ♡</p>
+</div>
+</section>
+
+<section id="jar">
+<div class="script">A little happiness</div>
+<h2>Jar of Happiness ✨</h2>
+<p>Tap the magical jar to discover a little compliment.</p>
+<div class="jar" onclick="wish()">🏺</div>
+<div class="message" id="jarMessage">Your happiness is worth celebrating!</div>
+<button onclick="wish()">GET A HAPPY WISH</button>
+</section>
+
+<section id="sky">
+<div class="script">Look up, Alisa</div>
+<h2>A Sky Full of Wishes 🌙</h2>
+<p>Every star has a little wish for you. Tap them!</p>
+<div>
+<span class="star" onclick="starWish(0)">⭐</span>
+<span class="star" onclick="starWish(1)">✨</span>
+<span class="star" onclick="starWish(2)">🌟</span>
+<span class="star" onclick="starWish(3)">💫</span>
+</div>
+<div class="message" id="starMessage">Choose a star to reveal your wish.</div>
+</section>
+
+<section id="cake">
+<div class="script">It's your special day</div>
+<h2>Make a Wish 🎂</h2>
+<div class="cake" onclick="blow()">🎂</div>
+<span id="candle">🕯️ 🕯️ 🕯️</span>
+<p>Tap the cake to blow out the candles!</p>
+<button onclick="blow()">BLOW THE CANDLES ✨</button>
+<div class="message" id="cakeMessage"></div>
+</section>
+
+<section id="gifts">
+<div class="script">Three little surprises</div>
+<h2>Mystery Gifts 🎁</h2>
+<p>Choose a gift and discover what's inside.</p>
+<div class="gifts">
+<span class="gift" onclick="gift(0)">🎁</span>
+<span class="gift" onclick="gift(1)">🎀</span>
+<span class="gift" onclick="gift(2)">💝</span>
+</div>
+<div class="message" id="giftMessage">Your surprise is waiting...</div>
+</section>
+
+<section>
+<div class="script">One last thing...</div>
+<h2>Keep Smiling, Alisa ❤️</h2>
+<p>May the coming year bring you peaceful mornings, adventures worth remembering, and a thousand reasons to be proud of yourself.</p>
+<button onclick="finalSurprise()">ONE LAST SURPRISE ❤️</button>
+</section>
+
+<div id="final">
+<div>
+<div class="script">For you, Alisa ♡</div>
+<h2>Keep Smiling!</h2>
+<p>And if I could make one wish today, it would be to see you happy, always.</p>
+<p>Never stop being the wonderful person you are. Happy Birthday! 🌷</p>
+<button onclick="closeFinal()">CLOSE ♡</button>
+</div>
+</div>
+
+<footer>MADE WITH ♥ JUST FOR ALISA</footer>
+
+<script>
+const wishes=[
+"You have a beautiful heart. Never change! 💗",
+"You deserve every bit of happiness coming your way. 🌸",
+"Keep believing in yourself. Your dreams matter! ✨",
+"Your smile makes ordinary days brighter. 😊",
+"May life surprise you with beautiful moments. 🌷",
+"You're stronger and more amazing than you realise. 💫"
+];
+
+const stars=[
+"May all your biggest dreams come true. ⭐",
+"May happiness always find its way to you. 🌙",
+"May every new beginning bring something beautiful. ✨",
+"May you always have reasons to smile. 💗"
+];
+
+function openLetter(){
+document.getElementById("letterText").classList.add("show");
+document.getElementById("letterText").scrollIntoView({behavior:"smooth",block:"center"});
+}
+
+function wish(){
+document.getElementById("jarMessage").textContent=
+wishes[Math.floor(Math.random()*wishes.length)];
+}
+
+function starWish(i){
+document.getElementById("starMessage").textContent=stars[i];
+}
+
+let blown=false;
+function blow(){
+if(blown)return;
+blown=true;
+document.getElementById("candle").textContent="💨";
+document.getElementById("cakeMessage").textContent="Your wish has been sent to the universe! Make it happen, Alisa! 💖";
+confetti();
+}
+
+const gifts=[
+"Inside this gift: a lifetime supply of smiles and happiness! 😊",
+"Inside this gift: beautiful memories and endless adventures! 🌸",
+"Inside this gift: a reminder that you are an amazing friend! 💝"
+];
+const opened=new Set();
+function gift(i){
+document.getElementById("giftMessage").textContent=gifts[i];
+opened.add(i);
+confetti();
+}
+
+function finalSurprise(){
+document.getElementById("final").classList.add("show");
+confetti();
+}
+function closeFinal(){
+document.getElementById("final").classList.remove("show");
+}
+
+function confetti(){
+for(let i=0;i<35;i++){
+const p=document.createElement("div");
+p.className="petals";
+p.textContent=["🌸","✨","💗","🌹","🎉"][Math.floor(Math.random()*5)];
+p.style.left=Math.random()*100+"vw";
+p.style.animationDuration=(2+Math.random()*3)+"s";
+p.style.fontSize=(12+Math.random()*20)+"px";
+document.body.appendChild(p);
+setTimeout(()=>p.remove(),5000);
+}
+}
+
+setInterval(()=>{
+const p=document.createElement("div");
+p.className="petals";
+p.textContent=["🌸","♡","✨"][Math.floor(Math.random()*3)];
+p.style.left=Math.random()*100+"vw";
+p.style.animationDuration=(5+Math.random()*5)+"s";
+p.style.fontSize="18px";
+document.body.appendChild(p);
+setTimeout(()=>p.remove(),10000);
+},900);
+</script>
+</body>
+</html>
